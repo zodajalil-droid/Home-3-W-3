@@ -1,0 +1,43 @@
+.box{
+      max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.244);
+}
+
+.a2{
+    display: flex;
+    gap: 30px;
+}
+
+.a3{
+    display: flex;
+    gap: 10px;
+}
+
+.a5{
+    display: none;
+}
+
+.button_header {
+    background-color: rgba(56, 191, 242, 1);
+    color: black;
+    border: none;
+    border-radius: 100px;
+    padding: 15px 25px;
+}
+
+@media (max-width: 500px) {
+    .a2{
+        display: none;
+    }
+    .a4{
+        display: none;
+    }
+    .a5{
+        display: inline;
+    }
+}
