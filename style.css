@@ -87,3 +87,164 @@
 }
 
 
+.d1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.d1 h1 {
+    font-size: 40px;
+    color: #25263d;
+}
+
+.box2 {
+    max-width: 1120px;
+    margin: auto;
+    padding: 40px;
+    background-color: #eaf3f6;
+    border-radius: 45px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.d2 {
+    width: 45%;
+}
+
+.d2 img {
+    width: 100%;
+}
+
+.d3 {
+    width: 50%;
+}
+
+.wer1 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.wer2 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.wer3 {
+    display: flex;
+    gap: 10px;
+}
+
+.kl {
+    margin: 0;
+    padding: 12px 25px;
+    border-radius: 30px;
+    color: white;
+    white-space: nowrap;
+    font-size: 16px;
+}
+
+.kl1 {
+    background-color: #508df5;
+}
+
+.kl2 {
+    background-color: #ffb64e;
+}
+
+.kl3 {
+    background-color: #ff6b55;
+}
+
+.kl4 {
+    background-color: #43c878;
+}
+
+.kl5 {
+    background-color: #4cc0ef;
+}
+
+.kl6 {
+    background-color: #4b7bbd;
+}
+
+.kl7 {
+    background-color: #ad8cf7;
+}
+
+.wer4 h3 {
+    font-size: 20px;
+    color: #25263d;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+
+    .d1 h1 {
+        font-size: 26px;
+    }
+
+    .box2 {
+        width: 90%;
+        margin: auto;
+        padding: 15px;
+        flex-direction: column;
+        border-radius: 30px;
+    }
+
+    .d2 {
+        display: none;
+    }
+
+    .wer4 {
+        display: none;
+    }
+
+    .d3 {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .wer1,
+    .wer2,
+    .wer3 {
+        display: contents;
+    }
+
+    .kl {
+        margin: 0;
+        padding: 10px 8px;
+        font-size: 12px;
+        border-radius: 30px;
+        box-sizing: border-box;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .kl1 {
+        width: 100%;
+    }
+
+    .kl2,
+    .kl3 {
+        width: calc(50% - 4px);
+    }
+
+    .kl4 {
+        width: 100%;
+    }
+
+    .kl5 {
+        width: 100%;
+    }
+
+    .kl6,
+    .kl7 {
+        width: calc(50% - 4px);
+    }
+}
