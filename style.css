@@ -384,3 +384,23 @@
         min-height: 120px;
     }
 }
+
+.box4{
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.g1{
+    text-align: center;
+}
+
+.xx1{
+    margin-left: 220px;
+}
+
+.xx{
+  position: absolute;
+   left: 700px;
+   top: 2400px;
+}
