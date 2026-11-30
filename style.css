@@ -511,3 +511,262 @@
         display: none;
     }
 }
+
+.section6 {
+    max-width: 1200px;
+    margin: 90px auto 0;
+    padding: 0 24px;
+}
+
+.sec6-head {
+    text-align: center;
+    font-size: 46px;
+    line-height: 1.25;
+    font-weight: 600;
+    color: #22253B;
+    margin-bottom: 50px;
+}
+
+.sec6-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.price-item {
+    width: 31%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.price-icon {
+    width: 64px;
+    height: 64px;
+    display: block;
+}
+
+.price-text {
+    font-size: 15px;
+    line-height: 1.45;
+    color: #22253B;
+}
+
+@media (max-width: 500px) {
+    .section6 {
+        margin-top: 60px;
+        padding: 0 20px;
+    }
+
+    .sec6-head {
+        font-size: 28px;
+        margin-bottom: 36px;
+    }
+
+    .sec6-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 36px;
+    }
+
+    .price-item {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 16px;
+    }
+
+    .price-icon {
+        width: 68px;
+        height: 68px;
+    }
+
+    .price-text {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .price-text br {
+        display: none;
+    }
+}
+/*-----------------------------Sec 7--------------------------*/
+.section7 {
+    max-width: 1200px;
+    margin: 70px auto 0;
+    padding: 0 24px;
+}
+
+.sec7-table-card {
+    background-color: #FFFFFF;
+    border-radius: 36px;
+    padding: 40px 44px;
+    box-shadow: 0 12px 35px rgba(34, 37, 59, 0.05);
+}
+
+.t-row {
+    display: flex;
+    align-items: center;
+    padding: 16px 24px;
+    border-radius: 12px;
+    gap: 20px;
+}
+
+.t-row-gray {
+    background-color: #F2F6F9;
+}
+
+.t-head {
+    padding-top: 0;
+    padding-bottom: 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #38BFF2;
+}
+
+.t-col-1 {
+    width: 48%;
+    font-size: 16px;
+    color: #22253B;
+}
+
+.t-col-2 {
+    width: 26%;
+    font-size: 16px;
+    color: #22253B;
+}
+
+.t-col-3 {
+    width: 26%;
+    font-size: 16px;
+    color: #22253B;
+}
+
+.t-head .t-col-1,
+.t-head .t-col-2,
+.t-head .t-col-3 {
+    font-size: 14px;
+    color: #38BFF2;
+}
+
+.t-total {
+    padding-top: 24px;
+    padding-bottom: 4px;
+}
+
+.t-total .t-col-1,
+.t-total .t-col-2,
+.t-total .t-col-3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #22253B;
+}
+
+.sec7-note {
+    margin-top: 14px;
+    padding-left: 16px;
+    font-size: 13px;
+    color: #8E95A5;
+}
+
+.sec7-banner {
+    margin-top: 32px;
+    background-color: #EAF2F5;
+    border-radius: 36px;
+    padding: 36px 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.sec7-megaphone {
+    width: 68px;
+    height: auto;
+    display: block;
+}
+
+.sec7-banner-text {
+    width: 56%;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #22253B;
+}
+
+.sec7-btn {
+    background-color: #F15525;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 60px;
+    padding: 18px 32px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+@media (max-width: 500px) {
+    .section7 {
+        margin-top: 40px;
+        padding: 0 14px;
+    }
+
+    .sec7-table-card {
+        padding: 24px 16px;
+        border-radius: 24px;
+    }
+
+    .t-row {
+        padding: 14px 12px;
+        gap: 0;
+    }
+
+    .t-col-1 {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .t-col-2,
+    .t-col-3 {
+        display: none;
+    }
+
+    .t-head .t-col-1 {
+        font-size: 14px;
+    }
+
+    .t-total .t-col-1 {
+        font-size: 18px;
+    }
+
+    .sec7-note {
+        padding-left: 8px;
+        font-size: 12px;
+    }
+
+    .sec7-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 20px;
+        border-radius: 24px;
+        gap: 18px;
+    }
+
+    .sec7-megaphone {
+        width: 56px;
+    }
+
+    .sec7-banner-text {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .sec7-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
